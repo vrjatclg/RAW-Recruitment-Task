@@ -9,8 +9,9 @@ int main() {
     printf("2. Subtraction\n");
     printf("3. Multiplication\n");
     printf("4. Division\n");
+    printf("5. Modulus\n");
 
-    printf("Enter your choice (1-4): ");
+    printf("Enter your choice (1-5): ");
     scanf("%d", &choice);
 
     printf("Enter two numbers: ");
@@ -37,6 +38,9 @@ int main() {
                 printf("Result = %.2f\n", a / b);
             else
                 printf("Division by zero is not allowed.\n");
+            break;
+        case 5:
+            printf("Result = %d\n", (int)a % (int)b);
             break;
 
         default:
